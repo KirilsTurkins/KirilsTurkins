@@ -16,7 +16,7 @@
   &nbsp;·&nbsp;
   <a href="#stack">Stack</a>
   &nbsp;·&nbsp;
-  <a href="#public-work">Public work</a>
+  <a href="#public-work">Featured project</a>
 </p>
 
 <p align="center">
@@ -30,9 +30,11 @@
 
 ## 01 / Profile
 
-I am a dual Business Informatics student and software developer working where product thinking, architecture, implementation, and operations meet. I started programming at 12 and have since worked across scripting, full-stack products, automation, native clients, developer tooling, and game systems.
+I’m a software engineer at adesso SE in Berlin, where I build backend services with Java and Spring Boot while studying Business Informatics at Technische Hochschule Wildau. One of my first deployments was an analytics platform I delivered on a VM and later moved to Azure Container Apps. The move cut monthly server costs by 80% under the same usage.
 
-I prefer building **complete, understandable systems** rather than isolated features. A change should remain traceable from the user need through architecture, code, tests, documentation, deployment, and operation. The same principle shapes my game work: narrative and visual ideas must survive contact with gameplay, pacing, scene logic, animation, and engine constraints.
+I started programming at 12. Today I run AutoDealRadar, lead development on SolutionWCMD, and experiment with how coding agents can work together on a shared codebase. At adesso’s 2026 adSCAILE hackathon, a teammate and I won with a prototype for multi-agent orchestration.
+
+[LinkedIn](https://www.linkedin.com/in/kirilsturkins/) · [CV and PDF preview](https://github.com/KirilsTurkins/curriculum-vitae)
 
 **What I focus on**
 
@@ -41,30 +43,28 @@ I prefer building **complete, understandable systems** rather than isolated feat
 - Unity game architecture, narrative implementation, visual-development pipelines, reusable packages, and supporting web services.
 - Delivery systems that are observable, reversible, documented, and proportional to the actual project risk.
 
-> Most of my active engineering work lives in private repositories. The public repositories below are a selected cross-section rather than the complete footprint.
-
 <a id="systems"></a>
 
 ## 02 / Current systems
 
-### DealRadar · private product
+### [AutoDealRadar](https://autodealradar.de/) · vehicle sourcing
 
-A production-oriented vehicle sourcing and decision platform for dealer workflows. The system spans listing acquisition, normalization, structured analysis, recommendations, multi-tenant accounts, administration, native packaging, deployment, observability, and role-specific documentation.
+I founded AutoDealRadar to help used-car dealers decide which listings are worth a closer look. Dealers can compare offers from different marketplaces in one workspace and use AI-assisted recommendations to narrow their search. I built the subscription platform, signed up the first paying customers through direct outreach, and maintain the service.
 
 `Angular` · `TypeScript` · `Spring Boot` · `Java` · `PostgreSQL` · `Tauri` · `Rust` · `Docker` · `nginx`
 
 ### [SolutionWCMD](https://github.com/Solution-WCMD) · game universe
 
-An original, story-driven 2D game universe where charm meets dread. My work across the project connects narrative design, playable scene implementation, Unity systems, visual development, shared tooling, web infrastructure, and production coordination.
+I lead an interdisciplinary team building a story-driven 2D horror adventure in Unity 6. I work on gameplay, narrative systems, lighting, and editor tools, and coordinate with the artists who bring the bunker and its characters to life.
 
 `Unity 6` · `C#` · `URP 2D` · `Java` · `Angular` · `Narrative systems` · `Art pipelines`
 
-<a href="https://github.com/Solution-WCMD">
+<a href="https://www.solutionwcmd.com/studio/press/">
   <img src="./assets/solutionwcmd-showcase.webp" width="100%" alt="SolutionWCMD key art showing Vey, Nait, holographic Red-Eyed Drones, guards, and a Security Droid in an industrial bunker confrontation" />
 </a>
 
 <p align="center">
-  <sub>Original SolutionWCMD key art from the project visual-development library.</sub>
+  <sub>Artwork by SolutionWCMD. <a href="https://www.solutionwcmd.com/studio/press/">Download the key art from our press kit</a> · <a href="./NOTICE.md">Artwork credits</a></sub>
 </p>
 
 <p align="center">
@@ -135,14 +135,13 @@ The practical techniques behind the model include:
 
 <a id="public-work"></a>
 
-## 05 / Selected public work
+## 05 / Featured project
 
-| Repository | What it demonstrates | Main stack |
-| --- | --- | --- |
-| [Solution.Common](https://github.com/Solution-WCMD/SolutionWCMD-Common) | A reusable Unity foundation with shared utilities, patterns, abstractions, documentation, releases, and UPM installation. | C# · Unity |
-| [Duke Recovery](https://github.com/Solution-WCMD/SolutionWCMD-DukeRecovery) | A keyboard-first, terminal-aesthetic puzzle game created for the Together Java Game Jam and designed to exist inside the Solution universe. | Java · Gradle · Swing |
-| [SolutionWCMD Frontend](https://github.com/Solution-WCMD/SolutionWCMD-Frontend) | The public web presence and presentation layer for the SolutionWCMD universe. | Angular · TypeScript |
-| [SolutionWCMD Email Microservice](https://github.com/Solution-WCMD/SolutionWCMD-EmailMicroservice) | A focused backend service supporting the project website and its communication flows. | Java · Backend services |
+### [Latent Service Fabric](https://github.com/KirilsTurkins/latent-service-fabric)
+
+Latent Service Fabric is my experiment in agentic orchestration at scale. I use the development of a WebAssembly runtime to explore how coding agents can divide work across the runtime, language SDKs, and release tools while keeping their changes compatible. Shared interface definitions, pull requests, and CI checks give me a way to test whether independently developed pieces still work together.
+
+The runtime runs stateless services on demand. A deployed service can sit idle without a dedicated process, and each request starts with fresh state. The project is in experimental alpha.
 
 ## 06 / Engineering principles
 
